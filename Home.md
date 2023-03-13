@@ -1,4 +1,4 @@
-Display information as a series of data points connected by straight line segments similarly to a Spotfire line chart. The difference is that this mod adds the ability to shade background over a specific range, to draw reference lines for a single axis and to individually color and label vertical axes.
+This Mod for TIBCO Spotfire® can be used to display information as a series of data points connected by straight line segments similarly to a Spotfire line chart. The difference is that this mod adds the ability to shade background over a specific range, to draw reference lines for a single axis and to individually color and label vertical axes.
 
 This mod exposes the majority of the Plotly API through a JSON configuration interface described below.
 
