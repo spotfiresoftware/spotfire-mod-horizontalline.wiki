@@ -17,7 +17,7 @@ For information on how to use and share visualizations mods, [read the Spotfire�
 2. [Build the project](https://github.com/spotfiresoftware/spotfire-mod-horizontalline) in your preferred code editor. [Microsoft Visual Studio Code](https://code.visualstudio.com) is highly recommended.
 3. Open an analysis in Spotfire® and select Tools > Development > Create visualization mod from the menubar to connect to the project.
 
-For information on how to get started with visualization mod development, [read the TIBCO Spotfire® documentation](https://docs.tibco.com/pub/sfire-analyst/latest/doc/html/en-US/TIB_sfire-analyst_UsersGuide/modvis/modvis_how_to_use_a_visualization_mod.htm).
+For information on how to get started with visualization mod development, [read the Spotfire® documentation](https://docs.tibco.com/pub/sfire-analyst/latest/doc/html/en-US/TIB_sfire-analyst_UsersGuide/modvis/modvis_how_to_use_a_visualization_mod.htm).
 
 # Data Requirement
 
